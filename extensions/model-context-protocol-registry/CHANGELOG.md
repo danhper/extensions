@@ -1,5 +1,9 @@
 # Model Context Protocol Registry Changelog
 
+## [Add SignalBeam Careers Directory and SiteLens] - {PR_MERGE_DATE}
+
+- Find employer careers links with SignalBeam Careers Directory or check a public website and its email DNS records with SignalBeam SiteLens. Both servers connect directly in Raycast and use `mcp-remote` in other clients.
+
 ## [Add RaiseKit: Find Investors MCP Server] - 2027-01-01
 
 - Add RaiseKit: Find Investors to the official registry: find and match investors, maintain fundraising pipelines, log interactions, and prepare follow-up drafts for approval. Hosted Streamable HTTP server at https://raisekit.co/api/mcp with OAuth sign-in, a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients. Limited free usage; term-sheet review requires a paid plan.
